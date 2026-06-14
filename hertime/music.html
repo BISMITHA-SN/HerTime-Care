@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Relaxation &amp; Music — HerTime Care</title>
+  <meta name="description" content="Spotify playlists and relaxation music curated for your cycle — periods, sleep, focus, and calm.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+  <div id="loading-screen"><div class="loader-ring"></div><p>HerTime Care</p></div>
+  <div id="navbar-root"></div>
+
+  <section class="page-hero">
+    <span class="eyebrow">Press play, breathe out</span>
+    <h1>Relaxation &amp; Music</h1>
+    <p>Music eases tension, lifts your mood, and supports better rest. Browse Spotify playlists curated for every phase of your cycle.</p>
+  </section>
+
+  <!-- Relaxation tip -->
+  <section style="padding: 32px 24px 0;">
+    <div class="container">
+      <div class="tip-of-day reveal">
+        <h3>🎧 Relaxation Tip</h3>
+        <p id="relax-tip" style="transition:opacity .3s ease;">Close your eyes and focus only on the sounds — let thoughts drift past like clouds.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-pad">
+    <div class="container">
+
+      <!-- Playlist Tabs -->
+      <div class="filter-bar reveal" style="margin-bottom:32px;">
+        <button class="playlist-tab filter-chip active" data-playlist="period">🩸 Period Relief</button>
+        <button class="playlist-tab filter-chip" data-playlist="relax">🌿 Relax & Unwind</button>
+        <button class="playlist-tab filter-chip" data-playlist="focus">🧠 Focus</button>
+        <button class="playlist-tab filter-chip" data-playlist="sleep">🌙 Sleep</button>
+        <button class="playlist-tab filter-chip" data-playlist="meditation">🧘 Meditation</button>
+      </div>
+
+      <!-- Period Relief Panel -->
+      <div class="playlist-panel reveal" data-panel="period">
+        <div class="section-title" style="margin-bottom:24px;">
+          <h2 style="font-size:1.4rem;">🩸 Period Relief Playlists</h2>
+          <p>Soothing music specifically chosen to ease cramping, fatigue, and emotional heaviness during your period.</p>
+        </div>
+        <div class="grid-2">
+          <div class="card playlist-card">
+            <div class="spotify-wrap">
+              <iframe style="border-radius:12px" src="https://open.spotify.com/embed/playlist/37i9dQZF1DX3rxVfibe1L0?utm_source=generator&theme=0" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+            </div>
+            <div class="item-body">
+              <h3>Mood Booster</h3>
+              <p>Uplifting tracks to counter emotional dips during your period. Gentle energy when you need it most.</p>
+              <span class="badge badge-rose">Period</span>
+            </div>
+          </div>
+          <div class="card playlist-card">
+            <div class="spotify-wrap">
+              <iframe style="border-radius:12px" src="https://open.spotify.com/embed/playlist/37i9dQZF1DWXe9gFZP0gtP?utm_source=generator&theme=0" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+            </div>
+            <div class="item-body">
+              <h3>Acoustic Calm</h3>
+              <p>Soft acoustic songs to create a cozy, low-stimulation environment on heavy days.</p>
+              <span class="badge badge-plum">Soft</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Relax Panel -->
+      <div class="playlist-panel hidden" data-panel="relax">
+        <div class="section-title" style="margin-bottom:24px;">
+          <h2 style="font-size:1.4rem;">🌿 Relax &amp; Unwind</h2>
+          <p>Ambient and calming sounds to help you decompress, reduce cortisol, and fully let go.</p>
+        </div>
+        <div class="grid-2">
+          <div class="card playlist-card">
+            <div class="spotify-wrap">
+              <iframe style="border-radius:12px" src="https://open.spotify.com/embed/playlist/37i9dQZF1DWZd79rJ6a7lp?utm_source=generator&theme=0" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+            </div>
+            <div class="item-body">
+              <h3>Sleep</h3>
+              <p>Gentle tracks to help your body settle into stillness and release tension.</p>
+              <span class="badge badge-teal">Ambient</span>
+            </div>
+          </div>
+          <div class="card playlist-card">
+            <div class="spotify-wrap">
+              <iframe style="border-radius:12px" src="https://open.spotify.com/embed/playlist/37i9dQZF1DX4sWSpwq3LiO?utm_source=generator&theme=0" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+            </div>
+            <div class="item-body">
+              <h3>Peaceful Piano</h3>
+              <p>Slow, lyric-free piano music — ideal background for rest, journaling, or a warm bath.</p>
+              <span class="badge badge-plum">Piano</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Focus Panel -->
+      <div class="playlist-panel hidden" data-panel="focus">
+        <div class="section-title" style="margin-bottom:24px;">
+          <h2 style="font-size:1.4rem;">🧠 Focus Music</h2>
+          <p>Instrumental tracks to keep you concentrated on the days you need to work through discomfort.</p>
+        </div>
+        <div class="grid-2">
+          <div class="card playlist-card">
+            <div class="spotify-wrap">
+              <iframe style="border-radius:12px" src="https://open.spotify.com/embed/playlist/37i9dQZF1DX8NTLI2TtZa6?utm_source=generator&theme=0" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+            </div>
+            <div class="item-body">
+              <h3>Deep Focus</h3>
+              <p>Minimal, lyric-free tracks that help you zone in without distraction.</p>
+              <span class="badge badge-plum">Focus</span>
+            </div>
+          </div>
+          <div class="card playlist-card">
+            <div class="spotify-wrap">
+              <iframe style="border-radius:12px" src="https://open.spotify.com/embed/playlist/37i9dQZF1DX9sIqqvKsjEK?utm_source=generator&theme=0" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+            </div>
+            <div class="item-body">
+              <h3>Instrumental Study</h3>
+              <p>Classical and cinematic instrumentals for productive, calm concentration.</p>
+              <span class="badge badge-teal">Instrumental</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sleep Panel -->
+      <div class="playlist-panel hidden" data-panel="sleep">
+        <div class="section-title" style="margin-bottom:24px;">
+          <h2 style="font-size:1.4rem;">🌙 Sleep Music</h2>
+          <p>Slow, quiet, and sleep-inducing sounds to help you drift off and rest deeply.</p>
+        </div>
+        <div class="grid-2">
+          <div class="card playlist-card">
+            <div class="spotify-wrap">
+              <iframe style="border-radius:12px" src="https://open.spotify.com/embed/playlist/37i9dQZF1DWZd79rJ6a7lp?utm_source=generator&theme=0" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+            </div>
+            <div class="item-body">
+              <h3>Night Wind Down</h3>
+              <p>Slow-tempo ambient music to ease your mind into sleep mode after a long day.</p>
+              <span class="badge badge-teal">Sleep</span>
+            </div>
+          </div>
+          <div class="card playlist-card">
+            <div class="spotify-wrap">
+              <iframe style="border-radius:12px" src="https://open.spotify.com/embed/playlist/37i9dQZF1DX4PP3DA4J0N8?utm_source=generator&theme=0" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+            </div>
+            <div class="item-body">
+              <h3>Nature Sounds for Sleep</h3>
+              <p>Rain, forests, and gentle waves — nature's sleep aids available anytime.</p>
+              <span class="badge badge-teal">Nature</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Meditation Panel -->
+      <div class="playlist-panel hidden" data-panel="meditation">
+        <div class="section-title" style="margin-bottom:24px;">
+          <h2 style="font-size:1.4rem;">🧘 Meditation &amp; Mindfulness</h2>
+          <p>Calming soundscapes and guided tracks to support a mindfulness practice during your cycle.</p>
+        </div>
+        <div class="grid-2">
+          <div class="card playlist-card">
+            <div class="spotify-wrap">
+              <iframe style="border-radius:12px" src="https://open.spotify.com/embed/playlist/37i9dQZF1DX9uKNf5jGX6m?utm_source=generator&theme=0" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+            </div>
+            <div class="item-body">
+              <h3>Meditation</h3>
+              <p>Gentle frequencies and ambient tones designed to deepen calm and presence.</p>
+              <span class="badge badge-rose">Meditation</span>
+            </div>
+          </div>
+          <div class="card playlist-card">
+            <div class="spotify-wrap">
+              <iframe style="border-radius:12px" src="https://open.spotify.com/embed/playlist/37i9dQZF1DX1s9knjP51Oa?utm_source=generator&theme=0" width="100%" height="352" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+            </div>
+            <div class="item-body">
+              <h3>Calm Vibes</h3>
+              <p>Soft, slow tracks to pair with deep breathing, stretching, or simply being still.</p>
+              <span class="badge badge-plum">Calm</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Info cards -->
+      <div class="grid-3 stagger mt-8">
+        <div class="card">
+          <div class="feature-icon">🎼</div>
+          <h3>Calming Classical</h3>
+          <p>Soft piano and string arrangements help slow your breathing and ease anxiety naturally.</p>
+        </div>
+        <div class="card">
+          <div class="feature-icon">🌿</div>
+          <h3>Nature &amp; Ambient</h3>
+          <p>Rain, ocean waves, and forest sounds create a peaceful background for rest and recovery.</p>
+        </div>
+        <div class="card">
+          <div class="feature-icon">🧘</div>
+          <h3>Mindfulness Sounds</h3>
+          <p>Frequency-tuned audio that may help promote relaxation, focus, or deeper sleep.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <div id="footer-root"></div>
+
+  <script src="js/main.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/music.js"></script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Period Tracker — HerTime Care</title>
+  <meta name="description" content="Predict your next period, fertility window, and ovulation with an interactive calendar.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+  <div id="loading-screen"><div class="loader-ring"></div><p>HerTime Care</p></div>
+  <div id="navbar-root"></div>
+
+  <section class="page-hero">
+    <span class="eyebrow">Cycle insights</span>
+    <h1>Period Tracker</h1>
+    <p>Enter your cycle details to predict your next period, fertility window, and ovulation day — visualized on a calendar.</p>
+  </section>
+
+  <section class="section-pad">
+    <div class="container">
+
+      <!-- Form + Results row -->
+      <div class="tracker-grid">
+
+        <!-- Input Form -->
+        <div class="card tracker-form reveal">
+          <h3 style="margin-bottom:20px;">Your Cycle Details</h3>
+          <form id="period-form">
+            <div class="form-group">
+              <label class="form-label" for="last-period">Last period start date</label>
+              <input type="date" id="last-period" class="form-input" required>
+            </div>
+            <div class="tracker-form-row">
+              <div class="form-group">
+                <label class="form-label" for="cycle-length">Cycle length (days)</label>
+                <input type="number" id="cycle-length" class="form-input" value="28" min="20" max="45" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="period-length">Period length (days)</label>
+                <input type="number" id="period-length" class="form-input" value="5" min="2" max="10" required>
+              </div>
+            </div>
+            <button type="submit" class="btn btn-primary w-full">Calculate Predictions</button>
+          </form>
+
+          <div class="legend" style="margin-top:24px;">
+            <div class="legend-item"><span class="legend-dot" style="background:var(--rose-400);"></span> Period</div>
+            <div class="legend-item"><span class="legend-dot" style="background:#a7f3d0;"></span> Fertile window</div>
+            <div class="legend-item"><span class="legend-dot" style="background:var(--plum-400);"></span> Ovulation</div>
+            <div class="legend-item"><span class="legend-dot" style="background:var(--border);border:1.5px solid var(--rose-400);"></span> Today</div>
+          </div>
+        </div>
+
+        <!-- Results -->
+        <div id="period-results" class="result-cards hidden reveal">
+          <div id="result-next" class="result-card"></div>
+          <div id="result-fertile" class="result-card"></div>
+          <div id="result-ovulation" class="result-card"></div>
+          <div id="result-phase" class="result-card"></div>
+        </div>
+
+      </div>
+
+      <!-- Calendar — full width below -->
+      <div class="card calendar-card reveal" style="margin-top:32px;">
+        <div class="calendar-header">
+          <h3 id="calendar-label">Calendar</h3>
+          <div class="calendar-nav">
+            <button id="cal-prev" aria-label="Previous month">‹</button>
+            <button id="cal-next" aria-label="Next month">›</button>
+          </div>
+        </div>
+        <div class="calendar-grid" id="calendar-grid">
+          <p class="text-muted text-sm" style="grid-column:1/-1;padding:20px 0;">Enter your cycle details above to see your personalized calendar.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <div id="footer-root"></div>
+
+  <script src="js/main.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/period-tracker.js"></script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mood Tracker — HerTime Care</title>
+  <meta name="description" content="Log your daily mood, view your weekly mood chart, and get personalized insights.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+  <div id="loading-screen"><div class="loader-ring"></div><p>HerTime Care</p></div>
+  <div id="navbar-root"></div>
+
+  <section class="page-hero">
+    <span class="eyebrow">Check in with yourself</span>
+    <h1>Mood Tracker</h1>
+    <p>Your mood can shift throughout your cycle — logging it daily helps you spot patterns and plan ahead with kindness.</p>
+  </section>
+
+  <section class="section-pad">
+    <div class="container">
+
+      <!-- Today's check-in — full width card at top -->
+      <div class="card mood-checkin reveal">
+        <h3 class="text-center" style="margin-bottom:6px;">How are you feeling today?</h3>
+        <p class="text-center text-muted text-sm" style="margin-bottom:20px;">Select the emoji that best matches your mood right now</p>
+        <div class="mood-options" id="mood-options"></div>
+        <div class="insight-box" id="mood-insight" style="margin-top:16px;"></div>
+      </div>
+
+      <!-- Chart + History side by side below -->
+      <div class="mood-bottom-grid">
+
+        <div class="card">
+          <h3 style="margin-bottom:20px;">📊 Weekly Mood Chart</h3>
+          <div class="mood-chart" id="mood-chart"></div>
+          <div class="mood-chart-labels">
+            <span>Low</span><span>High</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 style="margin-bottom:20px;">🕐 Recent History</h3>
+          <div class="mood-history-list" id="mood-history-list">
+            <p class="text-muted text-sm">No entries yet. Log your first mood above.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div id="footer-root"></div>
+
+  <script src="js/main.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/mood.js"></script>
+</body>
+</html>

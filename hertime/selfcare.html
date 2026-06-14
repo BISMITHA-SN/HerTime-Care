@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Self-Care — HerTime Care</title>
+  <meta name="description" content="Daily wellness tips, a motivation generator, and stress-relief activities for your cycle.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+  <div id="loading-screen"><div class="loader-ring"></div><p>HerTime Care</p></div>
+  <div id="navbar-root"></div>
+
+  <section class="page-hero">
+    <span class="eyebrow">You matter</span>
+    <h1>Self-Care</h1>
+    <p>Small moments of care add up. Explore today's tip, get a dose of motivation, and try a stress-relief activity.</p>
+  </section>
+
+  <section class="section-pad">
+    <div class="container">
+
+      <div class="grid-2" style="align-items:start;gap:32px;">
+        <!-- Tip of the Day -->
+        <div class="tip-of-day reveal">
+          <h3>💡 Tip of the Day</h3>
+          <p id="daily-tip">Loading today's tip...</p>
+          <p style="font-size:.78rem;color:rgba(255,255,255,.7);margin-top:12px;">Updates daily — check back tomorrow for a new tip.</p>
+        </div>
+
+        <!-- Motivation Box -->
+        <div class="motivation-box reveal">
+          <h3 class="mb-4">✨ Need a little encouragement?</h3>
+          <p id="motivation-text" style="font-family:var(--font-display);font-size:1.15rem;font-style:italic;color:var(--rose-700);margin-bottom:20px;min-height:60px;display:flex;align-items:center;transition:opacity .2s ease;"></p>
+          <button class="btn btn-primary" id="motivation-btn">✨ New Motivation</button>
+        </div>
+      </div>
+
+      <!-- Breathing Exercise -->
+      <div class="card reveal mt-8" style="text-align:center;max-width:480px;margin:32px auto 0;">
+        <h3 class="mb-4">🌬️ Quick Breathing Exercise</h3>
+        <p class="mb-6" style="font-size:.9rem;">Box breathing: inhale, hold, exhale, hold — each for 4 seconds. Reduces stress in minutes.</p>
+        <div id="breath-circle" style="width:120px;height:120px;border-radius:50%;background:linear-gradient(135deg,var(--rose-400),var(--plum-400));margin:0 auto 20px;display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:1.1rem;transition:transform 4s ease,opacity .5s ease;">
+          Ready
+        </div>
+        <button class="btn btn-secondary" id="breath-btn">Start Breathing</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-pad" style="background:var(--rose-50);">
+    <div class="container">
+      <div class="section-title reveal">
+        <span class="eyebrow">Stress relief</span>
+        <h2>Self-Care Activities</h2>
+        <p>Simple practices to help you feel more grounded, comfortable, and cared for.</p>
+      </div>
+      <div class="grid-4 stagger" id="activity-grid"></div>
+    </div>
+  </section>
+
+  <!-- Wellness Checklist -->
+  <section class="section-pad">
+    <div class="container">
+      <div class="section-title reveal">
+        <span class="eyebrow">Daily ritual</span>
+        <h2>Your Wellness Checklist</h2>
+        <p>Small daily habits that compound into real wellbeing. Check off what you've done today.</p>
+      </div>
+      <div class="card reveal" style="max-width:540px;margin:0 auto;">
+        <div id="checklist"></div>
+        <button class="btn btn-ghost btn-sm mt-6" id="reset-checklist" style="width:100%;">Reset for Today</button>
+      </div>
+    </div>
+  </section>
+
+  <div id="footer-root"></div>
+
+  <script src="js/main.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/selfcare.js"></script>
+  <script>
+    // Breathing exercise
+    const breathBtn = document.getElementById('breath-btn');
+    const breathCircle = document.getElementById('breath-circle');
+    let breathInterval = null;
+    const phases = [
+      { text: 'Inhale', scale: 1.4, dur: 4000 },
+      { text: 'Hold',   scale: 1.4, dur: 4000 },
+      { text: 'Exhale', scale: 1.0, dur: 4000 },
+      { text: 'Hold',   scale: 1.0, dur: 4000 },
+    ];
+    let phaseIndex = 0;
+
+    breathBtn.addEventListener('click', () => {
+      if (breathInterval) {
+        clearInterval(breathInterval);
+        breathInterval = null;
+        breathBtn.textContent = 'Start Breathing';
+        breathCircle.textContent = 'Ready';
+        breathCircle.style.transform = 'scale(1)';
+        return;
+      }
+      breathBtn.textContent = 'Stop';
+      function runPhase() {
+        const p = phases[phaseIndex % phases.length];
+        breathCircle.textContent = p.text;
+        breathCircle.style.transform = `scale(${p.scale})`;
+        phaseIndex++;
+      }
+      runPhase();
+      breathInterval = setInterval(runPhase, 4000);
+    });
+
+    // Wellness checklist
+    const CHECKLIST_ITEMS = [
+      '💧 Drank enough water today',
+      '🥗 Ate a nutritious meal',
+      '🚶 Moved my body (even 10 min)',
+      '😴 Got adequate sleep last night',
+      '🧘 Took a mindful moment',
+      '📵 Had a screen break',
+      '💗 Did something kind for myself',
+    ];
+
+    function renderChecklist() {
+      const saved = JSON.parse(localStorage.getItem('hertime_checklist') || '{}');
+      const today = new Date().toDateString();
+      const state = saved.date === today ? saved.checked || {} : {};
+
+      const container = document.getElementById('checklist');
+      container.innerHTML = CHECKLIST_ITEMS.map((item, i) => `
+        <label style="display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid var(--border);cursor:pointer;font-size:.95rem;color:var(--text-main);">
+          <input type="checkbox" data-index="${i}" ${state[i] ? 'checked' : ''} style="width:18px;height:18px;accent-color:var(--rose-500);cursor:pointer;">
+          <span style="${state[i] ? 'text-decoration:line-through;color:var(--text-muted);' : ''}">${item}</span>
+        </label>
+      `).join('');
+
+      container.querySelectorAll('input[type=checkbox]').forEach(cb => {
+        cb.addEventListener('change', () => {
+          const idx = cb.dataset.index;
+          state[idx] = cb.checked;
+          localStorage.setItem('hertime_checklist', JSON.stringify({ date: today, checked: state }));
+          renderChecklist();
+          if (cb.checked) Toast.show('✅ Habit checked off!', 'success');
+        });
+      });
+    }
+
+    document.getElementById('reset-checklist').addEventListener('click', () => {
+      localStorage.removeItem('hertime_checklist');
+      renderChecklist();
+      Toast.show('Checklist reset', 'info');
+    });
+
+    document.addEventListener('DOMContentLoaded', renderChecklist);
+  </script>
+</body>
+</html>

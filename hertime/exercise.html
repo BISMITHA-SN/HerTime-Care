@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercise — HerTime Care</title>
+  <meta name="description" content="Beginner-friendly workout recommendations organized by category, with search and filtering.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+  <div id="loading-screen"><div class="loader-ring"></div><p>HerTime Care</p></div>
+  <div id="navbar-root"></div>
+
+  <section class="page-hero">
+    <span class="eyebrow">Move gently</span>
+    <h1>Exercise Library</h1>
+    <p>Gentle, beginner-friendly exercises organized by category. Listen to your body and adjust intensity as needed.</p>
+  </section>
+
+  <section class="section-pad">
+    <div class="container">
+
+      <div class="filter-bar reveal">
+        <div class="search-input-wrap">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="exercise-search" class="form-input" placeholder="Search exercises (e.g. yoga, stretch)...">
+        </div>
+        <button class="filter-chip active" data-category="all">All</button>
+        <button class="filter-chip" data-category="yoga">Yoga</button>
+        <button class="filter-chip" data-category="cardio">Cardio</button>
+        <button class="filter-chip" data-category="strength">Strength</button>
+        <button class="filter-chip" data-category="stretching">Stretching</button>
+      </div>
+
+      <div class="grid-auto" id="exercise-grid"></div>
+
+      <div class="card mt-8 reveal">
+        <h3 class="mb-4">⚠️ General Safety Tips</h3>
+        <ul style="list-style:disc;padding-left:20px;display:flex;flex-direction:column;gap:8px;color:var(--text-muted);">
+          <li>Always listen to your body — stop if you feel sharp pain or dizziness.</li>
+          <li>Stay hydrated before, during, and after exercise.</li>
+          <li>Lower intensity on heavy-flow days; gentle movement is still beneficial.</li>
+          <li>Warm up for 5 minutes before any cardio or strength session.</li>
+          <li>Consult a healthcare provider if symptoms are severe or unusual.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div id="footer-root"></div>
+
+  <script src="js/main.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/exercise.js"></script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nutrition — HerTime Care</title>
+  <meta name="description" content="Discover healthy foods and meal ideas to support your body during your cycle.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+  <div id="loading-screen"><div class="loader-ring"></div><p>HerTime Care</p></div>
+  <div id="navbar-root"></div>
+
+  <section class="page-hero">
+    <span class="eyebrow">Eat well, feel better</span>
+    <h1>Nutrition Guide</h1>
+    <p>Search and filter foods that help ease menstrual symptoms — from iron-rich greens to magnesium-packed treats.</p>
+  </section>
+
+  <section class="section-pad">
+    <div class="container">
+
+      <div class="filter-bar reveal">
+        <div class="search-input-wrap">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="food-search" class="form-input" placeholder="Search foods (e.g. spinach, ginger)...">
+        </div>
+        <button class="filter-chip active" data-category="all">All</button>
+        <button class="filter-chip" data-category="iron">Iron-Rich</button>
+        <button class="filter-chip" data-category="omega3">Omega-3</button>
+        <button class="filter-chip" data-category="magnesium">Magnesium</button>
+        <button class="filter-chip" data-category="carbs">Complex Carbs</button>
+        <button class="filter-chip" data-category="hydration">Hydrating</button>
+        <button class="filter-chip" data-category="protein">Protein</button>
+      </div>
+
+      <div class="grid-auto" id="food-grid"></div>
+    </div>
+  </section>
+
+  <section class="section-pad" style="background:var(--rose-50);">
+    <div class="container">
+      <div class="section-title reveal">
+        <span class="eyebrow">Meal ideas</span>
+        <h2>Recommended meals for your cycle</h2>
+        <p>Simple, nourishing combinations built from the foods above.</p>
+      </div>
+      <div class="grid-4 stagger" id="meal-suggestions"></div>
+    </div>
+  </section>
+
+  <div id="footer-root"></div>
+
+  <script src="js/main.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/nutrition.js"></script>
+</body>
+</html>

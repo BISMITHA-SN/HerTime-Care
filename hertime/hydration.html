@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hydration Tracker — HerTime Care</title>
+  <meta name="description" content="Track your daily water intake, set goals, and view your progress in real time.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+  <div id="loading-screen"><div class="loader-ring"></div><p>HerTime Care</p></div>
+  <div id="navbar-root"></div>
+
+  <section class="page-hero">
+    <span class="eyebrow">Stay refreshed</span>
+    <h1>Hydration Tracker</h1>
+    <p>Proper hydration helps reduce bloating and fatigue during your cycle. Log your intake and watch the goal fill up.</p>
+  </section>
+
+  <section class="section-pad">
+    <div class="container">
+
+      <div class="hydration-layout reveal">
+
+        <!-- Left: Circle + buttons -->
+        <div class="hydration-main">
+          <div id="water-circle" class="water-circle" style="--pct:0;">
+            <div class="water-circle-inner">
+              <div class="wc-pct" id="water-pct">0%</div>
+              <div class="wc-label">of daily goal</div>
+            </div>
+          </div>
+
+          <p class="water-amount" id="water-amount">0 ml / 2000 ml</p>
+
+          <div class="progress-bar-wrap" style="width:100%;max-width:280px;">
+            <div class="progress-bar-fill" id="water-progress-fill" style="width:0%"></div>
+          </div>
+
+          <div class="water-buttons">
+            <button class="btn btn-secondary" data-add-water="100">+100 ml</button>
+            <button class="btn btn-secondary" data-add-water="250">+250 ml</button>
+            <button class="btn btn-secondary" data-add-water="500">+500 ml</button>
+          </div>
+
+          <div class="water-goal-row">
+            <label class="form-label" for="water-goal-input">Daily goal (ml)</label>
+            <div style="display:flex;gap:8px;align-items:center;">
+              <input type="number" id="water-goal-input" class="form-input" style="max-width:110px;" min="500" step="100" value="2000">
+              <button class="btn btn-primary btn-sm" id="save-goal">Save</button>
+              <button class="btn btn-ghost btn-sm" id="reset-water">Reset</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Log + tips -->
+        <div class="hydration-side">
+          <div class="card">
+            <h4 style="margin-bottom:16px;display:flex;align-items:center;gap:8px;">💧 Today's Log</h4>
+            <div class="water-history" id="water-history">
+              <p class="text-muted text-sm">No entries yet — tap a button to log water.</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="feature-icon">💡</div>
+            <h3>Why hydration matters</h3>
+            <p>Drinking enough water helps regulate body temperature, reduce bloating, and ease period headaches.</p>
+          </div>
+
+          <div class="card">
+            <div class="feature-icon">🍵</div>
+            <h3>Herbal tea counts too</h3>
+            <p>Ginger and chamomile teas count toward your fluid intake and may help with nausea and cramps.</p>
+          </div>
+
+          <div class="card">
+            <div class="feature-icon">🍉</div>
+            <h3>Water-rich foods</h3>
+            <p>Watermelon, cucumber, and strawberries are tasty ways to boost hydration alongside water.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div id="footer-root"></div>
+
+  <script src="js/main.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/hydration.js"></script>
+</body>
+</html>

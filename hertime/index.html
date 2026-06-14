@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HerTime Care — Your Complete Wellness Companion</title>
+  <meta name="description" content="Track your cycle, hydration, mood, nutrition, and self-care — all in one beautifully designed wellness companion.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+  <div id="loading-screen"><div class="loader-ring"></div><p>HerTime Care</p></div>
+  <div id="navbar-root"></div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-content">
+        <span class="eyebrow">Your wellness, your way</span>
+        <h1>Care for <span class="accent">every phase</span> of your cycle</h1>
+        <p>HerTime Care brings together period tracking, nutrition, fitness, hydration, mood logging, and self-care into one calm, supportive space — designed for real life.</p>
+        <div class="hero-actions">
+          <a href="period-tracker.html" class="btn btn-primary btn-lg">🩸 Start Tracking</a>
+          
+        </div>
+      </div>
+
+      <!-- Aligned stats panel — no floating badges -->
+      <div class="hero-visual">
+        <div class="hero-stats-panel">
+          <div class="hero-panel-ring">
+            <div class="cycle-ring">
+              <div class="cycle-ring-inner">
+                <span class="day-label">Cycle Day</span>
+                <span class="day-num" id="hero-cycle-day">—</span>
+                <span class="day-phase" id="hero-cycle-phase">Set up tracker</span>
+              </div>
+            </div>
+          </div>
+          <div class="hero-panel-badges">
+            <div class="hero-badge">
+              <span class="hb-icon">💧</span>
+              <div class="hb-text">
+                <span class="hb-label">Hydration</span>
+                <span class="hb-value" id="hero-hydration">—</span>
+              </div>
+            </div>
+            <div class="hero-badge">
+              <span class="hb-icon">😊</span>
+              <div class="hb-text">
+                <span class="hb-label">Today's Mood</span>
+                <span class="hb-value" id="hero-mood">—</span>
+              </div>
+            </div>
+            <div class="hero-badge">
+              <span class="hb-icon">🩸</span>
+              <div class="hb-text">
+                <span class="hb-label">Next Period</span>
+                <span class="hb-value" id="hero-period">—</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="section-pad">
+    <div class="container">
+      <div class="section-title reveal">
+        <span class="eyebrow">What you get</span>
+        <h2>Everything you need, in one place</h2>
+        <p>From cycle predictions to relaxation playlists — tools built around how your body actually feels.</p>
+      </div>
+      <div class="grid-4 stagger">
+        <div class="feature-card">
+          <div class="feature-icon">🩸</div>
+          <h3>Period Tracker</h3>
+          <p>Predict your next period, fertility window, and ovulation with a visual calendar.</p>
+          <a href="period-tracker.html" class="feature-link">Track now →</a>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">💧</div>
+          <h3>Hydration</h3>
+          <p>Log water intake, set daily goals, and watch your progress fill up in real time.</p>
+          <a href="hydration.html" class="feature-link">Log water →</a>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">😊</div>
+          <h3>Mood Tracker</h3>
+          <p>Check in daily, view your weekly mood chart, and get gentle insights.</p>
+          <a href="mood.html" class="feature-link">Check in →</a>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🥗</div>
+          <h3>Nutrition</h3>
+          <p>Search and filter foods that ease symptoms, plus curated meal ideas for each phase.</p>
+          <a href="nutrition.html" class="feature-link">Explore foods →</a>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🧘</div>
+          <h3>Exercise Library</h3>
+          <p>Beginner-friendly workouts organized by category — searchable and filterable.</p>
+          <a href="exercise.html" class="feature-link">Find a workout →</a>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🌸</div>
+          <h3>Self-Care</h3>
+          <p>Daily wellness tips, a random motivation generator, and stress-relief activities.</p>
+          <a href="selfcare.html" class="feature-link">Take a break →</a>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🎵</div>
+          <h3>Relaxation Music</h3>
+          <p>Curated Spotify playlists for relaxation, focus, and comfort during your cycle.</p>
+          <a href="music.html" class="feature-link">Press play →</a>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🚑</div>
+          <h3>Emergency Support</h3>
+          <p>Quick access to healthcare contacts and helplines when you need them most.</p>
+          <a href="emergency.html" class="feature-link">View contacts →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="section-pad" style="background:var(--rose-50);">
+    <div class="container">
+      <div class="section-title reveal">
+        <span class="eyebrow">Getting started</span>
+        <h2>Three simple steps</h2>
+        <p>No sign-up required. Your data stays on your device using local storage — 100% private.</p>
+      </div>
+      <div class="steps-row reveal">
+        <div class="step">
+          <div class="step-num">1</div>
+          <h3>Enter your cycle info</h3>
+          <p>Add your last period date and average cycle length to get personalized predictions.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <h3>Track daily habits</h3>
+          <p>Log water intake, mood, and exercise — everything updates instantly and saves automatically.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <h3>Get personalized insights</h3>
+          <p>View calendars, charts, and gentle recommendations tailored to your patterns.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section-pad">
+    <div class="container">
+      <div class="cta-banner reveal">
+        <h2>Start your wellness journey today</h2>
+        <p>Set up your cycle tracker in under a minute — no account, no hassle, no ads.</p>
+        <a href="period-tracker.html" class="btn btn-primary btn-lg">Get Started Free →</a>
+      </div>
+    </div>
+  </section>
+
+  <div id="footer-root"></div>
+
+  <script src="js/main.js"></script>
+  <script src="js/components.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // Hydration
+      const hydration = localStorage.getItem('hertime_hydration');
+      if (hydration) {
+        const h = JSON.parse(hydration);
+        const pct = Math.min(Math.round((h.intake / h.goal) * 100), 100);
+        document.getElementById('hero-hydration').textContent = pct + '%';
+      }
+      // Mood
+      const moodLog = localStorage.getItem('hertime_mood_log');
+      if (moodLog) {
+        const log = JSON.parse(moodLog);
+        const today = new Date().toDateString();
+        const todayEntry = log.find(e => e.date === today);
+        const moods = { great:'😄 Great', good:'🙂 Good', okay:'😐 Okay', low:'😔 Low', stressed:'😣 Stressed' };
+        if (todayEntry) document.getElementById('hero-mood').textContent = moods[todayEntry.mood];
+      }
+      // Period
+      const period = localStorage.getItem('hertime_period_data');
+      if (period) {
+        const p = JSON.parse(period);
+        if (p.lastPeriod) {
+          const last = new Date(p.lastPeriod + 'T00:00:00');
+          const next = new Date(last);
+          next.setDate(next.getDate() + (parseInt(p.cycleLength) || 28));
+          const today = new Date(); today.setHours(0,0,0,0);
+          const days = Math.ceil((next - today) / 86400000);
+          document.getElementById('hero-period').textContent = days >= 0 ? 'In ' + days + 'd' : 'Overdue';
+          // Cycle day
+          const cycleDay = Math.ceil((today - last) / 86400000);
+          document.getElementById('hero-cycle-day').textContent = Math.max(cycleDay, 1);
+          const cl = parseInt(p.cycleLength) || 28;
+          let phase = 'Follicular Phase';
+          if (cycleDay <= (parseInt(p.periodLength) || 5)) phase = 'Menstrual Phase';
+          else if (cycleDay >= cl - 16 && cycleDay <= cl - 12) phase = 'Ovulation Phase';
+          else if (cycleDay > cl - 12) phase = 'Luteal Phase';
+          document.getElementById('hero-cycle-phase').textContent = phase;
+        }
+      }
+    });
+  </script>
+</body>
+</html>
