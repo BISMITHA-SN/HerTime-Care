@@ -17,7 +17,6 @@ Open `index.html` in any modern browser — no build step or server required.
 | Page | File | Description |
 |------|------|-------------|
 | Home | `index.html` | Hero, features overview, live dashboard stats, testimonials, CTA |
-| About | `about.html` | Mission, vision, project overview, benefits |
 | Period Tracker | `period-tracker.html` | Cycle prediction, fertility window, ovulation, interactive calendar |
 | Nutrition | `nutrition.html` | 15+ foods, search & filter by category, meal recommendations |
 | Exercise | `exercise.html` | 15 exercises, category filter, search, safety tips |
@@ -26,7 +25,7 @@ Open `index.html` in any modern browser — no build step or server required.
 | Self-Care | `selfcare.html` | Daily tip, motivation generator, breathing exercise, wellness checklist |
 | Relaxation & Music | `music.html` | Tabbed YouTube playlists (Relax/Focus/Sleep/Meditation) |
 | Emergency Support | `emergency.html` | Healthcare helplines, emergency contacts with call buttons |
-| Contact | `contact.html` | Validated contact form, 6-item FAQ accordion |
+
 
 ### 🎨 Design System
 - **Dark / Light mode** with system preference detection + localStorage persistence
@@ -57,8 +56,7 @@ Open `index.html` in any modern browser — no build step or server required.
 
 ```
 hertime/
-├── index.html              # Home page
-├── about.html              # About page
+├── index.html              # Home page         
 ├── period-tracker.html     # Period Tracker
 ├── nutrition.html          # Nutrition Guide
 ├── exercise.html           # Exercise Library
@@ -67,7 +65,6 @@ hertime/
 ├── selfcare.html           # Self-Care Hub
 ├── music.html              # Relaxation & Music
 ├── emergency.html          # Emergency Support
-├── contact.html            # Contact + FAQ
 ├── css/
 │   ├── style.css           # Design system, variables, shared components
 │   ├── home.css            # Home page specific styles
@@ -82,7 +79,6 @@ hertime/
 │   ├── exercise.js         # Exercise data + search/filter
 │   ├── selfcare.js         # Tips, motivations, activities
 │   ├── music.js            # Playlist tabs + tip rotator
-│   └── contact.js          # Form validation
 └── README.md
 ```
 
